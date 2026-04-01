@@ -9,7 +9,7 @@ function Navbar(){
     <nav className="navbar">
       <div className="navbar-container">
         <Link to="/" className="navbar-brand">
-          Buffalo ShopHub
+          ShopBay
         </Link>
         <div className="navbar-links">
           <Link to="/" className="navbar-link">Home</Link>
